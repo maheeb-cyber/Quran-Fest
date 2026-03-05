@@ -32,8 +32,12 @@ export default function Home() {
           
           <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
             <div className="glass-panel px-6 py-4 rounded-2xl flex flex-col items-center min-w-[160px]">
-              <span className="text-sm text-slate-300 uppercase tracking-wider mb-1">Prize Money</span>
+              <span className="text-sm text-slate-300 uppercase tracking-wider mb-1">Champion Prize</span>
               <span className="text-3xl font-bold text-primary font-display">100 TK</span>
+            </div>
+            <div className="glass-panel px-6 py-4 rounded-2xl flex flex-col items-center min-w-[160px]">
+              <span className="text-sm text-slate-300 uppercase tracking-wider mb-1">Submission Date</span>
+              <span className="text-xl font-bold text-white font-display">6 - 16 Ramadan</span>
             </div>
             <div className="glass-panel px-6 py-4 rounded-2xl flex flex-col items-center min-w-[160px]">
               <span className="text-sm text-slate-300 uppercase tracking-wider mb-1">Entry Fee</span>
