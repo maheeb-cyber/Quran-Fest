@@ -50,13 +50,13 @@ export function AudioInput({ value, onChange, error: formError }: AudioInputProp
 
   return (
     <div className="space-y-4">
-      <div className="flex bg-muted p-1 rounded-xl">
+      <div className="flex bg-black/40 p-1 rounded-xl border border-primary/20">
         <button
           type="button"
           onClick={() => { setMode("record"); if (!hasAudio) clearAudio(); }}
           className={cn(
             "flex-1 py-2 text-sm font-semibold rounded-lg transition-all",
-            mode === "record" ? "bg-white text-primary shadow-sm" : "text-muted-foreground hover:text-foreground"
+            mode === "record" ? "bg-primary text-primary-foreground shadow-sm" : "text-slate-400 hover:text-primary"
           )}
         >
           Record Mic
@@ -66,22 +66,22 @@ export function AudioInput({ value, onChange, error: formError }: AudioInputProp
           onClick={() => { setMode("upload"); if (!hasAudio) clearAudio(); }}
           className={cn(
             "flex-1 py-2 text-sm font-semibold rounded-lg transition-all",
-            mode === "upload" ? "bg-white text-primary shadow-sm" : "text-muted-foreground hover:text-foreground"
+            mode === "upload" ? "bg-primary text-primary-foreground shadow-sm" : "text-slate-400 hover:text-primary"
           )}
         >
           Upload File
         </button>
       </div>
 
-      <div className="min-h-[160px] flex flex-col items-center justify-center border-2 border-dashed border-border rounded-xl p-6 bg-slate-50 relative overflow-hidden transition-colors hover:border-primary/50">
+      <div className="min-h-[160px] flex flex-col items-center justify-center border-2 border-dashed border-primary/20 rounded-xl p-6 bg-black/20 relative overflow-hidden transition-colors hover:border-primary/50">
         
         {hasAudio ? (
           <div className="flex flex-col items-center gap-4 w-full z-10">
-            <div className="w-16 h-16 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+            <div className="w-16 h-16 rounded-full bg-primary/10 text-primary flex items-center justify-center border border-primary/20">
               <Play fill="currentColor" className="w-8 h-8 ml-1" />
             </div>
-            <p className="text-sm font-medium text-slate-700">Audio Ready</p>
-            <audio src={value} controls className="w-full max-w-sm h-10 rounded-md" />
+            <p className="text-sm font-medium text-primary">Audio Ready</p>
+            <audio src={value} controls className="w-full max-w-sm h-10 rounded-md invert" />
             <Button 
               type="button" 
               variant="outline" 
@@ -100,7 +100,7 @@ export function AudioInput({ value, onChange, error: formError }: AudioInputProp
                   type="button"
                   onClick={isRecording ? stopRecording : startRecording}
                   className={cn(
-                    "w-20 h-20 rounded-full flex items-center justify-center text-white transition-all shadow-lg",
+                    "w-20 h-20 rounded-full flex items-center justify-center text-primary-foreground transition-all shadow-lg",
                     isRecording 
                       ? "bg-destructive animate-pulse shadow-destructive/50" 
                       : "bg-primary hover:bg-primary/90 hover:scale-105 shadow-primary/30"
@@ -109,17 +109,17 @@ export function AudioInput({ value, onChange, error: formError }: AudioInputProp
                   {isRecording ? <Square className="w-8 h-8 fill-current" /> : <Mic className="w-8 h-8" />}
                 </button>
                 <div className="text-center">
-                  <p className="text-lg font-bold text-slate-800 font-mono">
+                  <p className="text-lg font-bold text-primary font-mono">
                     {formatTime(recordingDuration)}
                   </p>
-                  <p className="text-sm text-slate-500">
+                  <p className="text-sm text-slate-400">
                     {isRecording ? "Recording in progress..." : "Tap to start recording"}
                   </p>
                 </div>
               </>
             ) : (
-              <label className="flex flex-col items-center justify-center w-full h-full cursor-pointer cursor-hover">
-                <div className="w-16 h-16 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+              <label className="flex flex-col items-center justify-center w-full h-full cursor-pointer group">
+                <div className="w-16 h-16 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-primary-foreground transition-colors border border-primary/20">
                   <Upload className="w-8 h-8" />
                 </div>
                 <span className="text-sm font-semibold text-primary">Click to browse files</span>

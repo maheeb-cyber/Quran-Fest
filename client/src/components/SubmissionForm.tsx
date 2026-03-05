@@ -46,12 +46,12 @@ export function SubmissionForm() {
       
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <Label htmlFor="name" className="text-slate-700 font-bold">Full Name</Label>
+          <Label htmlFor="name" className="text-primary font-bold">Full Name</Label>
           <Input 
             id="name" 
             placeholder="Abdullah Al-Mahdi" 
             {...form.register("name")}
-            className="bg-slate-50 border-slate-200 focus-visible:ring-primary h-12 rounded-xl text-base"
+            className="bg-black/40 border-primary/30 focus-visible:ring-primary h-12 rounded-xl text-base text-white placeholder:text-slate-500"
           />
           {form.formState.errors.name && (
             <p className="text-sm text-destructive">{form.formState.errors.name.message}</p>
@@ -59,13 +59,13 @@ export function SubmissionForm() {
         </div>
 
         <div className="space-y-2">
-          <Label htmlFor="email" className="text-slate-700 font-bold">Email Address</Label>
+          <Label htmlFor="email" className="text-primary font-bold">Email Address</Label>
           <Input 
             id="email" 
             type="email" 
             placeholder="student@example.com" 
             {...form.register("email")}
-            className="bg-slate-50 border-slate-200 focus-visible:ring-primary h-12 rounded-xl text-base"
+            className="bg-black/40 border-primary/30 focus-visible:ring-primary h-12 rounded-xl text-base text-white placeholder:text-slate-500"
           />
           {form.formState.errors.email && (
             <p className="text-sm text-destructive">{form.formState.errors.email.message}</p>
@@ -75,7 +75,7 @@ export function SubmissionForm() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="space-y-3">
-          <Label className="text-slate-700 font-bold">Class</Label>
+          <Label className="text-primary font-bold">Class</Label>
           <div className="grid grid-cols-3 gap-2">
             {CLASSES.map((cls) => (
               <label key={cls} className="cursor-pointer">
@@ -85,7 +85,7 @@ export function SubmissionForm() {
                   className="peer sr-only" 
                   {...form.register("studentClass")}
                 />
-                <div className="rounded-lg border-2 border-slate-200 py-2 text-center text-sm font-semibold text-slate-600 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary transition-all hover:border-primary/50">
+                <div className="rounded-lg border-2 border-primary/20 bg-black/40 py-2 text-center text-sm font-semibold text-slate-400 peer-checked:border-primary peer-checked:bg-primary/20 peer-checked:text-primary transition-all hover:border-primary/50">
                   {cls}
                 </div>
               </label>
@@ -97,7 +97,7 @@ export function SubmissionForm() {
         </div>
 
         <div className="space-y-3">
-          <Label className="text-slate-700 font-bold">Section</Label>
+          <Label className="text-primary font-bold">Section</Label>
           <div className="grid grid-cols-3 gap-2">
             {SECTIONS.map((sec) => (
               <label key={sec} className="cursor-pointer">
@@ -107,7 +107,7 @@ export function SubmissionForm() {
                   className="peer sr-only" 
                   {...form.register("section")}
                 />
-                <div className="rounded-lg border-2 border-slate-200 py-2 text-center text-sm font-semibold text-slate-600 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary transition-all hover:border-primary/50">
+                <div className="rounded-lg border-2 border-primary/20 bg-black/40 py-2 text-center text-sm font-semibold text-slate-400 peer-checked:border-primary peer-checked:bg-primary/20 peer-checked:text-primary transition-all hover:border-primary/50">
                   {sec}
                 </div>
               </label>
@@ -120,13 +120,13 @@ export function SubmissionForm() {
       </div>
 
       <div className="space-y-2">
-        <Label htmlFor="roll" className="text-slate-700 font-bold">Roll Number</Label>
+        <Label htmlFor="roll" className="text-primary font-bold">Roll Number</Label>
         <Input 
           id="roll" 
           type="number" 
           placeholder="e.g. 15" 
           {...form.register("roll", { valueAsNumber: true })}
-          className="bg-slate-50 border-slate-200 focus-visible:ring-primary h-12 rounded-xl text-base max-w-[200px]"
+          className="bg-black/40 border-primary/30 focus-visible:ring-primary h-12 rounded-xl text-base text-white placeholder:text-slate-500 max-w-[200px]"
         />
         {form.formState.errors.roll && (
           <p className="text-sm text-destructive">{form.formState.errors.roll.message}</p>
@@ -135,8 +135,8 @@ export function SubmissionForm() {
 
       <div className="space-y-2">
         <div className="flex justify-between items-end">
-          <Label htmlFor="description" className="text-slate-700 font-bold">About Your Recitation</Label>
-          <span className={cn("text-xs font-mono font-medium", isOverWords ? "text-destructive" : "text-slate-500")}>
+          <Label htmlFor="description" className="text-primary font-bold">About Your Recitation</Label>
+          <span className={cn("text-xs font-mono font-medium", isOverWords ? "text-destructive" : "text-primary/70")}>
             {wordCount} / 200 words
           </span>
         </div>
@@ -144,7 +144,7 @@ export function SubmissionForm() {
           id="description" 
           placeholder="Share your feelings about this Surah, or any details about your recitation style..." 
           {...form.register("description")}
-          className="bg-slate-50 border-slate-200 focus-visible:ring-primary min-h-[120px] rounded-xl resize-none text-base"
+          className="bg-black/40 border-primary/30 focus-visible:ring-primary min-h-[120px] rounded-xl resize-none text-base text-white placeholder:text-slate-500"
         />
         {form.formState.errors.description && (
           <p className="text-sm text-destructive">{form.formState.errors.description.message}</p>
@@ -152,7 +152,7 @@ export function SubmissionForm() {
       </div>
 
       <div className="space-y-2">
-        <Label className="text-slate-700 font-bold text-lg border-b border-slate-100 pb-2 block">
+        <Label className="text-primary font-bold text-lg border-b border-primary/10 pb-2 block">
           Your Audio Submission
         </Label>
         <AudioInput 

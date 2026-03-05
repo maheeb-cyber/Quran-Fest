@@ -60,10 +60,10 @@ export default function Home() {
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
           className="w-full max-w-4xl mx-auto"
         >
-          <div className="bg-card rounded-[2rem] p-6 sm:p-10 md:p-12 shadow-2xl shadow-black/20 border border-white/10">
-            <div className="mb-8 border-b border-slate-100 pb-6">
-              <h3 className="text-3xl font-display font-bold text-card-foreground">Submission Form</h3>
-              <p className="text-slate-500 mt-2 text-lg">Please fill in your details carefully and upload your recitation.</p>
+          <div className="bg-card rounded-[2rem] p-6 sm:p-10 md:p-12 shadow-2xl shadow-black/40 border border-primary/20">
+            <div className="mb-8 border-b border-primary/10 pb-6">
+              <h3 className="text-3xl font-display font-bold text-primary">Submission Form</h3>
+              <p className="text-slate-400 mt-2 text-lg">Please fill in your details carefully and upload your recitation.</p>
             </div>
             
             <SubmissionForm />

@@ -13,11 +13,11 @@
     --background: 222 58% 10%; /* Deep Blue */
     --foreground: 210 40% 98%; /* Off White */
 
-    --card: 0 0% 100%; /* White */
-    --card-foreground: 222 47% 11%; /* Very Dark Blue/Black */
+    --card: 222 58% 5%; /* Very Dark Blue/Black */
+    --card-foreground: 210 40% 98%; /* Off White */
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --popover: 222 58% 5%;
+    --popover-foreground: 210 40% 98%;
 
     --primary: 43 74% 49%; /* Gold */
     --primary-foreground: 222 58% 10%; /* Dark Blue on Gold */
@@ -25,8 +25,8 @@
     --secondary: 222 47% 6%; /* Almost Black / Very Dark Blue */
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 222 47% 12%;
+    --muted-foreground: 215.4 16.3% 56.9%;
 
     --accent: 43 74% 49%; /* Gold */
     --accent-foreground: 222 58% 10%;
@@ -34,8 +34,8 @@
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
+    --border: 222 47% 15%;
+    --input: 222 47% 15%;
     --ring: 43 74% 49%; /* Gold Focus Ring */
 
     --radius: 0.75rem;
